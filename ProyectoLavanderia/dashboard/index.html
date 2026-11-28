@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta name="author" content="Angel Angamarca, Xavier Coronel, Martina Polo y Sebastian Prado">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Dashboard Lavanderia</title>
+	<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+	<nav>
+		<ul>
+			<li><a href="index.html" class="activo">Inicio</a></li>
+			<li><a href="php/clientes.php">Clientes</a></li>
+			<li><a href="php/maquinas.php">Maquinas</a></li>
+			<li><a href="php/ordenes.php">Ordenes</a></li>
+		</ul>
+	</nav>
+
+	<main class="contenedor">
+		<header class="caja">
+			<h1>Lavandería Burbujas &amp; Agua - Panel de Control</h1>
+			<p>
+				Sistema para administrar clientes, controlar la disponibilidad de lavadoras y secadoras, 
+				y gestionar las órdenes de lavado de forma rápida y ordenada.
+			</p>
+			<br>
+			<a href="php/ordenes.php" class="btn">+ Nueva Orden</a>
+			<a href="php/clientes.php" class="btn btn-secundario">Ver Clientes</a>
+			<a href="php/maquinas.php" class="btn btn-secundario">Ver Máquinas</a>
+		</header>
+
+		<section class="resumen-tarjetas">
+			<article class="tarjeta">
+				<h3>Ingresos del Día</h3>
+				<p class="dato-destacado">$45.50</p>
+				<span>Total recaudado hoy</span>
+			</article>
+
+			<article class="tarjeta">
+				<h3>Lavadas del Día</h3>
+				<p class="dato-destacado">8</p>
+				<span>Órdenes registradas hoy</span>
+			</article>
+
+			<article class="tarjeta">
+				<h3>Máquinas Disponibles</h3>
+				<p class="dato-destacado">4 / 6</p>
+				<span>Lavadoras y secadoras libres</span>
+			</article>
+
+			<article class="tarjeta">
+				<h3>Listos para Entregar</h3>
+				<p class="dato-destacado">2</p>
+				<span>Pedidos pendientes de retiro</span>
+			</article>
+		</section>
+	</main>
+
+	<footer>
+		<p>Proyecto Lavandería &copy; 2026 - Angel Angamarca, Xavier Coronel, Martina Polo y Sebastián Prado</p>
+	</footer>
+
+</body>
+</html>

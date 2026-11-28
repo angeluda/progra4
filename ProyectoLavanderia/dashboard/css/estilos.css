@@ -1,0 +1,651 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: Tahoma, Arial, sans-serif;
+	background-color: #eef7fc;
+	color: #2c3e50;
+	line-height: 1.5;
+}
+
+nav {
+	background-color: #2b8cbe;
+	border-bottom: 4px solid #7bccc4;
+	padding: 12px 20px;
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+	gap: 15px;
+	max-width: 1000px;
+	margin: 0 auto;
+}
+
+nav a {
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 6px 12px;
+	border-radius: 15px;
+}
+
+nav a:hover, nav a.activo {
+	background-color: #ffffff;
+	color: #2b8cbe;
+}
+
+.contenedor {
+	max-width: 1000px;
+	margin: 20px auto;
+	padding: 0 15px;
+}
+
+.caja {
+	background-color: #ffffff;
+	padding: 20px;
+	border: 2px solid #bae4bc;
+	border-radius: 8px;
+	margin-bottom: 20px;
+}
+
+h1, h2 {
+	color: #1d6fa5;
+	margin-bottom: 10px;
+}
+
+.resumen-tarjetas {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 15px;
+	margin-bottom: 20px;
+}
+
+.tarjeta {
+	flex: 1 1 200px;
+	background-color: #ffffff;
+	padding: 15px;
+	border: 2px dashed #7bccc4;
+	border-radius: 8px;
+	text-align: center;
+}
+
+.tarjeta h3 {
+	font-size: 14px;
+	color: #4a6b82;
+}
+
+.dato-destacado {
+	font-size: 26px;
+	font-weight: bold;
+	color: #2b8cbe;
+	margin: 5px 0;
+}
+
+.tarjeta span {
+	font-size: 12px;
+	color: #6c8596;
+}
+
+.grupo-form {
+	margin-bottom: 12px;
+}
+
+.grupo-form label {
+	display: inline-block;
+	width: 150px;
+	font-weight: bold;
+}
+
+.grupo-form input[type="text"],
+.grupo-form select {
+	padding: 6px 8px;
+	width: 260px;
+	border: 1px solid #8ecae6;
+	border-radius: 4px;
+	background-color: #f9fdff;
+}
+
+input[readonly] {
+	background-color: #e6eef2 !important;
+	color: #555555;
+}
+
+.btn {
+	padding: 7px 14px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-weight: bold;
+	background-color: #2b8cbe;
+	color: #ffffff;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 14px;
+}
+
+.btn:hover {
+	background-color: #1d6fa5;
+}
+
+.btn-secundario {
+	background-color: #8faec2;
+}
+
+.btn-secundario:hover {
+	background-color: #6d8fa6;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 10px;
+	background-color: #ffffff;
+}
+
+table th, table td {
+	border: 1px solid #b8dff0;
+	padding: 8px 10px;
+	text-align: left;
+	font-size: 14px;
+}
+
+table th {
+	background-color: #d9f0fa;
+	color: #1d6fa5;
+}
+
+table tr:nth-child(even) {
+	background-color: #f5fbfe;
+}
+
+.badge {
+	padding: 3px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.libre {
+	background-color: #d4f4dd;
+	color: #1e6b34;
+}
+
+.ocupado {
+	background-color: #ffd6d6;
+	color: #9e1c1c;
+}
+
+.proceso {
+	background-color: #fff2cc;
+	color: #8a6500;
+}
+
+.error-msj {
+	color: #d93025;
+	font-size: 13px;
+	margin-left: 154px;
+	display: block;
+}
+
+.error-input {
+	border: 2px solid #d93025 !important;
+	background-color: #fff5f5 !important;
+}
+
+.alerta-ok {
+	background-color: #d4f4dd;
+	color: #1e6b34;
+	padding: 8px 12px;
+	border-radius: 4px;
+	margin-bottom: 12px;
+}
+
+.alerta-error {
+	background-color: #ffd6d6;
+	color: #9e1c1c;
+	padding: 8px 12px;
+	border-radius: 4px;
+	margin-bottom: 12px;
+}
+
+footer {
+	text-align: center;
+	padding: 15px;
+	font-size: 13px;
+	color: #5c7687;
+}
+
+.subtitulo-camisetas {
+	font-size: 13px;
+	color: #5c7687;
+	margin-bottom: 18px;
+}
+
+.grid-camisetas {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+	justify-content: center;
+}
+
+.camiseta-contenedor {
+	width: 280px;
+	height: 315px;
+	perspective: 900px;
+	filter: drop-shadow(0 4px 6px rgba(29, 111, 165, 0.25));
+}
+
+.camiseta-card {
+	width: 100%;
+	height: 100%;
+	position: relative;
+	transform-style: preserve-3d;
+	transition: transform 0.6s;
+	cursor: pointer;
+}
+
+.camiseta-card.volteada {
+	transform: rotateY(180deg);
+}
+
+.camiseta-cara {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	backface-visibility: hidden;
+	-webkit-backface-visibility: hidden;
+	clip-path: polygon(
+		22% 8%,
+		37% 5%,
+		50% 10%,
+		63% 5%,
+		78% 8%,
+		100% 28%,
+		88% 43%,
+		78% 36%,
+		78% 98%,
+		22% 98%,
+		22% 36%,
+		12% 43%,
+		0% 28%
+	);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	padding: 34px 66px 18px 66px;
+	text-align: center;
+}
+
+.camiseta-frente {
+	background-color: #d9f0fa;
+	color: #1d6fa5;
+}
+
+.camiseta-card.volteada .camiseta-frente {
+	pointer-events: none;
+}
+
+/* Etiqueta de ropa en el cuello */
+.etiqueta-ropa {
+	background-color: #fffdf5;
+	border: 1px dashed #8faec2;
+	padding: 4px 10px;
+	border-radius: 2px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.etiqueta-ropa span {
+	display: block;
+	font-size: 9px;
+	letter-spacing: 1px;
+	color: #6c8596;
+}
+
+.etiqueta-ropa strong {
+	display: block;
+	font-size: 12px;
+	color: #2c3e50;
+}
+
+.estampado-frontal {
+	border: 2px solid #2b8cbe;
+	background-color: #ffffff;
+	padding: 12px 10px;
+	border-radius: 6px;
+	width: 100%;
+}
+
+.estampado-marca {
+	display: block;
+	font-size: 10px;
+	font-weight: bold;
+	letter-spacing: 1.5px;
+	color: #7bccc4;
+	margin-bottom: 4px;
+}
+
+.nombre-estampado {
+	font-size: 16px;
+	font-weight: bold;
+	color: #1d6fa5;
+	word-wrap: break-word;
+}
+
+.pista-voltear {
+	font-size: 11px;
+	color: #4a6b82;
+}
+
+.camiseta-reverso {
+	background-color: #2b8cbe;
+	color: #ffffff;
+	transform: rotateY(180deg);
+	pointer-events: none;
+}
+
+.camiseta-card.volteada .camiseta-reverso {
+	pointer-events: auto;
+}
+
+.costura-espalda {
+	width: 70%;
+	border-top: 2px dashed #bae4bc;
+	margin-top: 4px;
+}
+
+.info-espalda {
+	width: 100%;
+	text-align: left;
+	font-size: 12px;
+	background-color: rgba(255, 255, 255, 0.14);
+	padding: 8px;
+	border-radius: 5px;
+}
+
+.info-espalda p {
+	margin-bottom: 6px;
+	word-wrap: break-word;
+}
+
+.acciones-camiseta {
+	display: flex;
+	gap: 8px;
+}
+
+.acciones-camiseta a {
+	background-color: #ffffff;
+	color: #1d6fa5;
+	text-decoration: none;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 4px 9px;
+	border-radius: 4px;
+}
+
+.acciones-camiseta a.btn-elim-link {
+	background-color: #ffd6d6;
+	color: #9e1c1c;
+}
+
+.cabecera-zona {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-bottom: 15px;
+}
+
+.subtitulo-zona {
+	font-size: 13px;
+	color: #5c7687;
+}
+
+.btn-notif {
+	background-color: #f39c12;
+	color: #ffffff;
+}
+
+.btn-notif:hover {
+	background-color: #d68910;
+}
+
+.titulo-seccion-mini {
+	font-size: 15px;
+	color: #2c3e50;
+	margin: 12px 0 10px 0;
+	border-bottom: 1px dashed #b8dff0;
+	padding-bottom: 4px;
+}
+
+.fila-canastas {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 15px;
+	min-height: 95px;
+	padding: 10px;
+	background-color: #f4fafd;
+	border: 1px dashed #8ecae6;
+	border-radius: 6px;
+	margin-bottom: 18px;
+}
+
+.texto-vacio {
+	font-size: 13px;
+	color: #7a93a3;
+	margin: auto;
+}
+
+.canasta-card {
+	width: 190px;
+	cursor: grab;
+	user-select: none;
+	transition: transform 0.2s;
+}
+
+.canasta-card:active {
+	cursor: grabbing;
+	transform: scale(1.04);
+}
+
+.ropa-pila {
+	display: flex;
+	justify-content: center;
+	gap: 4px;
+	height: 16px;
+	margin-bottom: -4px;
+}
+
+.prenda {
+	width: 34px;
+	height: 18px;
+	border-radius: 10px 10px 0 0;
+	display: inline-block;
+}
+
+.prenda.p1 { background-color: #e74c3c; }
+.prenda.p2 { background-color: #f1c40f; }
+.prenda.p3 { background-color: #3498db; }
+
+.canasta-lavada .prenda.p1 { background-color: #5dade2; }
+.canasta-lavada .prenda.p2 { background-color: #76d7c4; }
+.canasta-lavada .prenda.p3 { background-color: #ffffff; border: 1px solid #8ecae6; }
+
+.cesta-base {
+	background-color: #3b8ea5;
+	color: #ffffff;
+	padding: 10px;
+	border-radius: 4px 4px 14px 14px;
+	border-top: 4px solid #266070;
+	text-align: center;
+	box-shadow: 0 3px 5px rgba(0, 0, 0, 0.12);
+}
+
+.canasta-lavada .cesta-base {
+	background-color: #2e86c1;
+	border-top-color: #1b4f72;
+}
+
+.cesta-base strong {
+	display: block;
+	font-size: 15px;
+}
+
+.cesta-base span {
+	display: block;
+	font-size: 12px;
+	margin: 3px 0;
+}
+
+.destino-tag {
+	display: inline-block;
+	background-color: #ffffff;
+	color: #1d6fa5;
+	padding: 2px 6px;
+	border-radius: 4px;
+	font-size: 11px;
+	margin-top: 4px;
+}
+
+.destino-tag.listo-secar {
+	background-color: #fff3cd;
+	color: #856404;
+	font-weight: bold;
+}
+
+.grid-maquinas-visual {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+.maquina-box {
+	width: 245px;
+	background-color: #73b5a7;
+	border: 3px solid #2c3e50;
+	border-radius: 12px;
+	padding: 12px;
+	box-shadow: 4px 4px 0px #2c3e50;
+	transition: transform 0.2s, background-color 0.2s;
+}
+
+.maquina-box.tipo-secadora {
+	background-color: #8ecae6;
+}
+
+.maquina-box.maquina-hover {
+	transform: scale(1.03);
+	outline: 4px dashed #f39c12;
+}
+
+.maq-panel-sup {
+	background-color: #e8f4f2;
+	border: 2px solid #2c3e50;
+	border-radius: 6px;
+	padding: 5px 8px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 8px;
+}
+
+.maq-id {
+	font-weight: bold;
+	font-size: 13px;
+	color: #2c3e50;
+}
+
+.maq-display {
+	background-color: #1e272e;
+	color: #2ecc71;
+	font-family: monospace;
+	font-weight: bold;
+	padding: 2px 6px;
+	border-radius: 4px;
+	font-size: 13px;
+}
+
+.banner-maquina {
+	background-color: #ffffff;
+	border: 1px solid #2c3e50;
+	border-radius: 4px;
+	padding: 4px 6px;
+	font-size: 11px;
+	text-align: center;
+	margin-bottom: 10px;
+	color: #2c3e50;
+}
+
+.banner-maquina.banner-ding {
+	background-color: #fff3cd;
+	border: 2px solid #e67e22;
+	color: #7e5109;
+	font-weight: bold;
+}
+
+/* Tambor circular */
+.maq-tambor {
+	width: 115px;
+	height: 115px;
+	margin: 0 auto 10px auto;
+	border-radius: 50%;
+	background-color: #d6eaf8;
+	border: 8px solid #ecf0f1;
+	outline: 2px solid #2c3e50;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+
+.texto-tambor {
+	font-size: 12px;
+	color: #5d6d7e;
+}
+
+.ropa-dentro {
+	position: relative;
+	width: 70px;
+	height: 70px;
+}
+
+.bolita-ropa {
+	position: absolute;
+	width: 28px;
+	height: 22px;
+	border-radius: 8px;
+}
+
+.bolita-ropa.r1 { background-color: #e74c3c; top: 8px; left: 10px; }
+.bolita-ropa.r2 { background-color: #f1c40f; top: 30px; left: 5px; }
+.bolita-ropa.r3 { background-color: #2980b9; top: 22px; left: 34px; }
+
+.maq-tambor.girando .ropa-dentro {
+	animation: girarTambor 1.2s linear infinite;
+}
+
+@keyframes girarTambor {
+	from { transform: rotate(0deg); }
+	to { transform: rotate(360deg); }
+}
+
+.maq-pie {
+	text-align: center;
+	min-height: 30px;
+}
+
+.btn-sacar-listo {
+	background-color: #27ae60;
+	color: #ffffff;
+}
+
+.btn-sacar-listo:hover {
+	background-color: #1e8449;
+}
